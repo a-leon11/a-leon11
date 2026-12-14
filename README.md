@@ -6,7 +6,7 @@ Sales Analyst on the finance and analytics side of auto lending, and most of wha
 here comes from that: looking at money, spotting what doesn't add up, and explaining it
 clearly.
 
-I work in Spanish and English.
+I work in Spanish, French and English.
 
 ### Projects
 
